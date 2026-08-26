@@ -123,7 +123,7 @@ function Hero() {
                   </span>
                 </div>
                 <span className="font-body text-sm font-medium text-ivory/90 sm:text-base">
-                  8 exclusive residences · Kufri, 8,500 ft
+                  7 exclusive residences · Kufri, 8,500 ft
                 </span>
               </div>
             </Reveal>
@@ -359,7 +359,7 @@ function Villas() {
 
             <Reveal delay={0.14}>
               <p className="mt-7 max-w-lg font-body text-base font-light leading-relaxed text-ivory/70 sm:text-lg">
-                Eight neo-classical mansions, each turned toward the Himalaya.
+                Seven neo-classical mansions, each turned toward the Himalaya.
                 Stone that carries weight. Timber that carries warmth. Glass
                 that hands the mountains back to you, whole. Room enough to
                 gather everyone you love — still enough to hear yourself think.

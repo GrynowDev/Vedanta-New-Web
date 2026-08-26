@@ -69,7 +69,7 @@ export function CollectionHeader() {
       </Reveal>
       <Reveal delay={0.1}>
         <SectionLead className="mx-auto mt-6 max-w-2xl text-center">
-          Eight private Himalayan mansions — each room considered, each view
+          Seven private Himalayan mansions — each room considered, each view
           unhurried. Explore the spaces that define life at Vedanta.
         </SectionLead>
       </Reveal>

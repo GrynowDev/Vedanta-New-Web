@@ -190,7 +190,7 @@ export default function Villas() {
             </Reveal>
             <Reveal delay={0.14}>
               <p className="mt-6 font-body text-base font-light leading-relaxed text-ivory/65 sm:text-lg">
-                Eight residences. Same generous footprint. Each with its own
+                Seven residences. Same generous footprint. Each with its own
                 outlook on the mountain. Enquire for the villa that fits your
                 dates and group.
               </p>

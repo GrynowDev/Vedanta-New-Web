@@ -143,14 +143,14 @@ export const VILLA_SPECS = [
   { label: "Villa Area", value: "5,500", unit: "sq.ft" },
   { label: "Personal Lawn", value: "1,800", unit: "sq.ft" },
   { label: "Storeys", value: "3", unit: "levels" },
-  { label: "Private Residences", value: "08", unit: "only" },
+  { label: "Private Residences", value: "07", unit: "only" },
 ];
 
 export const TRUST_STATS = [
   {
     title: "Private Residences",
-    text: "An exclusive collection of just eight Himalayan mansions, reserved for a handful of guests at a time.",
-    value: 8,
+    text: "An exclusive collection of just seven Himalayan mansions, reserved for a handful of guests at a time.",
+    value: 7,
     suffix: "",
     unit: "",
     thumb: BROCHURE.villaTwilight,
@@ -821,7 +821,7 @@ export const TIMELINE = [
   {
     year: "Vedanta",
     title: "A Sanctuary in Kufri",
-    text: "Eight villas conceived as a private Himalayan retreat.",
+    text: "Seven villas conceived as a private Himalayan retreat.",
   },
   {
     year: "Future",
@@ -833,7 +833,7 @@ export const TIMELINE = [
 export const SUSTAINABILITY = [
   {
     title: "Low-Density Development",
-    text: "Only eight villas across the estate — space to breathe.",
+    text: "Only seven villas across the estate — space to breathe.",
   },
   {
     title: "Native Vegetation",
@@ -1071,7 +1071,7 @@ export const GALLERY = [
 ];
 
 export const INVESTMENT = [
-  { value: "08", label: "Private Residences" },
+  { value: "07", label: "Private Residences" },
   { value: "5,500", label: "Sq.Ft Per Home" },
   { value: "24/7", label: "Concierge & Security" },
   { value: "365", label: "Days of Mountain Air" },
@@ -1116,7 +1116,7 @@ export const TESTIMONIALS = [
   },
   {
     quote:
-      "As someone who visits luxury retreats often, Vedanta stands apart for its privacy. Eight residences, endless silence, and hospitality that never intrudes.",
+      "As someone who visits luxury retreats often, Vedanta stands apart for its privacy. Seven residences, endless silence, and hospitality that never intrudes.",
     name: "David Chen",
     role: "Luxury Travel Advisor",
     rating: 4.7,
@@ -1144,6 +1144,161 @@ export const CONTACT = {
 };
 
 export const BLOGS = [
+  {
+    slug: "where-to-stay-in-kufri",
+    title: "Where to Stay in Kufri: Villas, Hotels, Homestays and Resorts Compared",
+    excerpt:
+      "Villa, hotel, homestay, or resort? Here's an honest comparison of where to stay in Kufri, what each option actually gives you, and who it suits.",
+    category: "Stay",
+    date: "2026-08-27",
+    readTime: "8 min read",
+    cover: "/blogs/where-to-stay-in-kufri.webp",
+    content: [
+      "Booking a place to stay in Kufri sounds simple until you actually start scrolling. One listing calls itself a \"villa\" and turns out to be a single room with a shared garden. Another calls itself a \"resort\" and is really a mid-sized hotel with a nicer name. The categories blur together on booking sites in a way that makes comparing them almost pointless, which is exactly why most people end up picking based on photos alone and hoping for the best.",
+      "So here's the plain version: what each type of stay in Kufri actually means, what it typically costs, and which one fits which kind of trip. No category is \"the best\" one here. Each one solves a different problem.",
+      {
+        h2: "A Quick Snapshot",
+      },
+      "Homestay — Typical price: roughly ₹1,000 to ₹3,000 per night. Best for: solo travelers, budget trips, wanting a local host.",
+      "Hotel — Typical price: roughly ₹3,000 to ₹15,000+ per night depending on star rating. Best for: convenience, predictable service, short stays.",
+      "Resort — Typical price: roughly ₹5,000 to ₹20,000+ per night. Best for: families wanting on-site activities and dining.",
+      "Villa (generic rental) — Typical price: roughly ₹6,000 to ₹12,000+ per night. Best for: groups wanting privacy and a full property to themselves.",
+      "Private residence-style villa — Typical price: higher, but scaled to a full luxury property, not a room. Best for: families or groups who want a genuinely private, high-end stay.",
+      "Prices shift constantly with season and demand, so treat these as a general sense of scale rather than a live quote. The real differences are in what you're actually getting for that money.",
+      {
+        h2: "Homestays: The Local, Budget-Friendly Option",
+      },
+      "A homestay in Kufri usually means a room or two inside a family-run home, often with meals included and a host who's genuinely happy to point you toward the good viewpoints nobody's put on a map yet. They're consistently the cheapest option in Kufri, and honestly, the most personal.",
+      "The trade-off is obvious: less privacy, shared common spaces in most cases, and a stay that depends heavily on how good that particular host happens to be. Great for solo travelers or couples on a tighter budget who don't mind trading polish for genuine local warmth.",
+      {
+        h2: "Hotels: Predictable, Convenient, and Everywhere",
+      },
+      "Hotels in Kufri span a huge range, from simple budget rooms to proper 5-star properties, and the appeal is consistency. You know roughly what you're getting: a room, a bathroom, breakfast if it's included, and staff trained to handle whatever comes up.",
+      "What you don't get is much sense of place. A hotel room in Kufri and a hotel room anywhere else in Himachal can feel interchangeable once you're inside it, which is fine if convenience is the priority but underwhelming if the mountains themselves were the reason you came.",
+      {
+        h2: "Resorts: Built for a Full Day, Not Just a Night",
+      },
+      "Resorts are essentially hotels with more on offer: restaurants, sometimes a spa, activity desks, occasionally a pool or play area for kids. They're built around the idea that you might not leave the property much, which works well for families who want everyone entertained without a lot of planning.",
+      "The catch is that a resort's \"mountain experience\" is often curated and a little manufactured, activities scheduled at set times, a dining room instead of a local dhaba, landscaping instead of actual forest. It's comfortable, but it's comfortable in a fairly generic way.",
+      {
+        h2: "Villas: Where the Category Gets Confusing",
+      },
+      "This is the one worth slowing down on, because \"villa\" in Kufri covers two genuinely different things.",
+      "Most villa listings on booking platforms are generic rental properties: a house with a few bedrooms, listed by an owner or a property management company, often shared or nearly identical to a dozen other listings in the same price bracket. They offer more space and privacy than a hotel room, which is real value, but the finish, the service, and the overall experience vary wildly from one listing to the next.",
+      "Then there's a smaller category: private, purpose-built villa residences, designed as a single high-end property rather than a rental unit carved out of someone's spare house. These sit at a different level entirely, closer to a private estate than a rented room, with the space, privacy, and design intention that a standard rental villa usually can't match. Vedanta by Vaishno's [luxury villas in Kufri](https://vedantabyvaishnogroup.com/luxury-villas-in-kufri) fall into this second category: private residences built specifically for the kind of stay where the setting itself, not the amenities list, is the point.",
+      "If you're choosing between a generic rental villa and a hotel, the villa usually wins on space and privacy. If you're choosing between a generic rental villa and a purpose-built private residence, the difference in quality of finish, service, and overall experience is significant enough that it's worth actually comparing the two before booking either.",
+      {
+        h2: "So Which One Should You Actually Pick?",
+      },
+      "Homestay: you're traveling solo or as a couple, budget matters more than privacy, and you'd genuinely enjoy a local host's company.",
+      "Hotel: you want a short, low-effort stay, predictable service, and don't need the property itself to be part of the experience.",
+      "Resort: you're traveling with kids or a larger family and want activities and dining handled on-site without much planning.",
+      "Generic rental villa: you're a group who wants more space and privacy than a hotel offers, and you're comfortable with some variability in quality between listings.",
+      "Private villa residence: privacy, space, and the setting itself are the entire point of the trip, and you'd rather pay for a genuinely elevated stay than gamble on a rental listing's photos matching reality.",
+      {
+        h2: "FAQs",
+      },
+      {
+        h3: "What's the actual difference between a villa and a resort in Kufri?",
+      },
+      "A resort is a single hotel-like property with shared facilities for all guests. A villa, whether a generic rental or a private residence, gives you an entire property to yourself, no shared common areas, no other guests wandering through.",
+      {
+        h3: "Are homestays safe and comfortable in Kufri?",
+      },
+      "Generally yes, especially the well-reviewed ones, but comfort and amenities vary a lot more than in a hotel since you're staying in someone's actual home rather than a purpose-built guest property.",
+      {
+        h3: "Is a villa more expensive than a hotel in Kufri?",
+      },
+      "Generic rental villas often land in a similar price range to mid-tier hotels, sometimes cheaper per person if you're splitting the cost across a group. Purpose-built private residences sit at a higher price point, reflecting the difference in space, design, and service.",
+      {
+        h3: "What's the best option for a family with young kids?",
+      },
+      "Resorts and private villas both work well, resorts for built-in activities and dining, private villas for space to spread out and quiet that doesn't depend on other guests around you.",
+      {
+        h3: "How far in advance should I book accommodation in Kufri?",
+      },
+      "For December and January especially, well in advance. These are peak snow-season months, and the better properties across every category fill up early.",
+    ],
+  },
+  {
+    slug: "kufri-vs-manali-vs-shimla",
+    title: "Kufri vs Manali vs Shimla: Which Hill Station Should You Actually Pick?",
+    excerpt:
+      "Kufri, Manali, and Shimla each suit a different kind of trip. Here's an honest, practical comparison: distance, crowds, weather, and who each one actually fits.",
+    category: "Travel",
+    date: "2026-08-26",
+    readTime: "9 min read",
+    cover: "/blogs/kufri-vs-manali-vs-shimla.webp",
+    content: [
+      "Ask five people which Himachal hill station to visit and you'll get five confident, contradictory answers, usually based on wherever they went once, in one season, with one kind of trip in mind. That's the problem with most \"best hill station\" advice: it's really just \"the one I liked.\"",
+      "Kufri, Manali, and Shimla aren't interchangeable versions of the same mountain trip. They're built for different travelers entirely. Kufri rewards people who want the mountains to feel like mountains: quiet, cold, a little empty. Shimla rewards people who want a town with character, history, and something to do after dinner. Manali rewards people who came for altitude and adrenaline and don't mind spending a full day just getting there.",
+      "So instead of a generic \"all three are beautiful,\" here's an honest breakdown of what each one actually delivers, and more usefully, what kind of trip each one quietly ruins if you pick wrong.",
+      {
+        h2: "First, the Basic Facts",
+      },
+      "Numbers don't lie, even when travel blogs do. Here's how the three actually stack up before any opinion enters the picture:",
+      "Altitude — Kufri: ~2,500–2,720 m (8,200–8,900 ft). Shimla: ~2,200 m (7,200 ft). Manali: ~2,050 m (6,700 ft) town level.",
+      "Distance from Delhi — Kufri: ~375 km. Shimla: ~360 km. Manali: ~545–570 km.",
+      "Typical drive time from Delhi — Kufri: 9–10 hours. Shimla: 8–9 hours. Manali: 10–14 hours.",
+      "Distance from Shimla — Kufri: 13–16 km. Shimla: (n/a). Manali: 245 km.",
+      "Crowd level — Kufri: Low. Shimla: High, especially Mall Road and The Ridge. Manali: Moderate to high in peak season.",
+      "Best known for — Kufri: Snow, forest, quiet mountain views. Shimla: Colonial architecture, toy train, town life. Manali: Adventure, trekking, Rohtang Pass.",
+      "Look closely at that \"distance\" row and one thing jumps out: Kufri and Shimla are practically neighbors, close enough to fold into a single trip without a second thought. Manali is a different proposition entirely, not a weekend detour but its own dedicated journey.",
+      {
+        h2: "How to Get There (and What That Journey Actually Feels Like)",
+      },
+      "Kufri and Shimla share the same road in: NH5 out of Delhi via Chandigarh, roughly 375 km, 8 to 10 hours depending on traffic near Kalka and the usual weekend crawl heading into the hills. An overnight Volvo bus to Shimla followed by a short taxi up to Kufri is the well-worn alternative, and honestly, sleeping through the boring stretch of highway isn't a bad trade. If you'd rather make the journey part of the trip, the Kalka–Shimla toy train is slower but genuinely worth doing once: 96 kilometres of mountain track, over a hundred tunnels, the kind of thing you only appreciate when you're not the one driving.",
+      "Manali asks for more patience. Figure 545 to 570 km and 10 to 14 hours via Chandigarh and Mandi, with more curves, more altitude gain, and more time spent white-knuckling a mountain road instead of looking at the view. For a family with toddlers or grandparents in tow, that extra 4 to 5 hours isn't a minor inconvenience. It's the difference between arriving relaxed and arriving needing a day just to recover.",
+      {
+        h2: "Weather and Snow: What You'll Actually Get",
+      },
+      "All three go cold in winter, but not in the same way. Kufri, sitting highest of the three, tends to feel it first and feel it hardest: nights that drop below freezing, sometimes down to -5°C when a proper cold spell moves through, and snow that settles here before it's touched Shimla at all. Shimla's winter is milder by comparison, generally hovering between 0 and 10°C, with its own snowfall usually landing in December and holding through February. Manali's town-level snow lines up with the other two on timing, but the real prize is Rohtang Pass, high enough that it holds snow well into spring, long after Kufri and Shimla have gone green again.",
+      "Come summer, all three do exactly what they're supposed to: pull you out of the plains heat into daytime temperatures sitting comfortably in the high teens to mid-20s °C.",
+      {
+        h2: "Crowds: The Thing Most Guides Quietly Skip Over",
+      },
+      "This is where the three really pull apart, and it's the detail that decides whether a trip feels like a retreat or an obstacle course. Shimla's Mall Road and Ridge turn genuinely chaotic during peak season. Parking becomes its own small crisis, the noise is constant, and \"lively\" starts to feel a lot like \"exhausting\" by day two. Manali carries its own crowd problem, especially around Solang Valley and the approach to Rohtang Pass, though its sprawl at least spreads the chaos out rather than concentrating it in one compact town center.",
+      "Kufri simply doesn't do this. Even in peak season, it stays quiet in a way the other two never quite manage: no traffic jams for a parking spot, no shoulder-to-shoulder Ridge walk. If what you actually want from a mountain trip is stillness rather than a livelier version of the city you just left, that difference matters more than any single attraction on a checklist.",
+      {
+        h2: "So Which One Actually Fits Your Trip?",
+      },
+      "Pick Kufri if you've only got 2 to 3 days, travel fatigue is a real concern, you're bringing kids or older parents along, and what you're chasing is snow without a fight to see it. It also tends to run 20 to 30% cheaper than Manali for similar accommodation, useful when a shorter trip means every rupee has to work a little harder.",
+      "Pick Shimla if colonial history actually interests you (the Viceregal Lodge, Christ Church, that whole faded-empire atmosphere), you want a walkable town with real restaurant and shopping options, and you're fine trading some peace for that liveliness.",
+      "Pick Manali if you've genuinely carved out 5 to 7 days, adventure is the point of the trip rather than a bonus, and you don't mind a long, tiring drive in exchange for a bigger, more varied destination.",
+      "A lot of travelers skip either/or entirely and combine Kufri with Shimla: nights spent in Kufri's quiet, days borrowed from Shimla for sightseeing and shopping. Given how close they sit to each other, it's less a compromise than just the obvious move.",
+      {
+        h2: "If You've Landed on Kufri",
+      },
+      "Here's the thing nobody mentions enough. If quiet and proximity are what pulled you toward Kufri in the first place, where you actually stay ends up mattering more than it would somewhere like Shimla, where the town itself is half the entertainment. In Kufri, the setting is the entertainment, so a standard hotel room with thin walls and a parking-lot view undercuts the entire reason you came. [A private villa in Kufri](https://vedantabyvaishnogroup.com/luxury-villas-in-kufri), with its own space and its own view, fits that kind of trip in a way a hotel room simply can't, especially if you're traveling as a family or a group who came here specifically to get away from noise, not find a smaller version of it.",
+      {
+        h2: "FAQs",
+      },
+      {
+        h3: "Which is better for a short trip, Kufri, Shimla, or Manali?",
+      },
+      "Kufri, if you're working with 2 to 3 days. It's the closest of the three in practical travel time, so less of your trip disappears into the drive.",
+      {
+        h3: "Is Kufri colder than Shimla?",
+      },
+      "Yes. Higher altitude means a few degrees colder on average, and snow usually settles here before it reaches Shimla.",
+      {
+        h3: "Can I visit Kufri and Shimla on the same trip?",
+      },
+      "Easily. They're 13 to 16 km apart, about a 25 to 45 minute drive, which makes combining them almost the default choice rather than an either/or.",
+      {
+        h3: "Is Manali worth the longer drive from Delhi?",
+      },
+      "If Rohtang Pass and serious high-altitude adventure are what you're after, yes, without question. If your days off are limited, that extra 4 to 5 hours each way is a real cost worth weighing against a shorter, closer trip.",
+      {
+        h3: "Which of the three is the quietest?",
+      },
+      "Kufri, and it's not close. Even at peak season, it never approaches the crowd density of Shimla's Mall Road or Manali's busiest stretches.",
+      {
+        h3: "Which is better for families with young kids or elderly parents?",
+      },
+      "Both Kufri and Shimla beat Manali here, mostly thanks to shorter travel time and less altitude-related fatigue. Between the two, Kufri gives you more quiet and space; Shimla gives you more amenities and easier walking.",
+    ],
+  },
   {
     slug: "concierge-service-kufri-luxury-travel-planning-himachal",
     title: "Concierge Service Kufri | Luxury Travel Planning, Himachal",
@@ -2386,21 +2541,6 @@ export const BLOGS = [
       "Silence in a mountain home is not the absence of life. It is the absence of interruption. Vedanta’s interiors favour materials that soften sound and hold warmth — timber, stone, textured fabrics — while rooms stay generous enough for families to gather without crowding.",
       "Light matters as much as layout. Tall openings frame the forest; evenings lean on firelight and low lamps. The goal is not a showroom. It is a room you can live in for days without feeling you should leave.",
       "Private lawns and decks extend that calm outdoors. Design here is quiet on purpose: fewer statements, more lasting comfort at altitude.",
-    ],
-  },
-  {
-    slug: "best-time-to-visit-kufri-for-a-private-stay",
-    title: "Best Time to Visit Kufri for a Private Stay",
-    excerpt:
-      "Summer coolness, spring colour, monsoon mist, winter snow — each season offers a different kind of Himalayan stillness.",
-    category: "Travel",
-    date: "2025-12-05",
-    readTime: "5 min read",
-    cover: "/brochure/villa-day.jpg",
-    content: [
-      "There is no single “best” month for Kufri — only the season that matches the stay you want. Summer brings cool days around 20°C and long evenings on the deck. Spring paints the hills with rhododendron. Monsoon wraps the estate in living green and soft fog. Winter brings snow and fireside hours.",
-      "For first-time guests seeking outdoor walks and golden light, late spring through early autumn is ideal. For romance and fireplaces, winter is unmatched. Families often prefer summer, when children can use lawns and trails without heavy layers.",
-      "Whenever you come, book for privacy first. With only eight residences, Vedanta stays intimate year-round — the mountain changes; the quiet does not.",
     ],
   },
   {

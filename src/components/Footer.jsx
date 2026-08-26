@@ -14,7 +14,7 @@ export default function Footer() {
               className="h-12 w-auto sm:h-14"
             />
             <p className="mt-6 max-w-md font-body text-sm font-light leading-relaxed text-ivory/60">
-              A private collection of eight Himalayan residences in Kufri, offered as intimate
+              A private collection of seven Himalayan residences in Kufri, offered as intimate
               mountain retreats. A home away from home — timeless, private, and profoundly still.
             </p>
           </div>
