@@ -36,6 +36,7 @@ import PropertyMarquee from "../components/PropertyMarquee";
 import TrustedBrands from "../components/TrustedBrands";
 import TestimonialsSection from "../components/TestimonialsSection";
 import DestinationsEscape from "../components/DestinationsEscape";
+import OurWork from "../components/OurWork";
 import Snowfall from "../components/Snowfall";
 import {
   MEDIA,
@@ -575,6 +576,7 @@ export default function Home() {
       />
       <PropertyMarquee items={PROPERTY_MARQUEE} />
       <Philosophy />
+      <OurWork />
       <Villas />
       <ResidenceShowcase />
       <WhyKufri />

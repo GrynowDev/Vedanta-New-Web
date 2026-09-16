@@ -5,6 +5,8 @@ export default function sitemap() {
   const routes = [
     "",
     "/luxury-villas-in-kufri",
+    "/luxury-apartments-in-kufri",
+    "/wellness-retreat-in-kufri",
     "/gallery",
     "/blogs",
     "/contact",

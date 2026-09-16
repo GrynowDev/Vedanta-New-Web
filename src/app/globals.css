@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&family=Outfit:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -11,6 +11,10 @@
   --stone: #8B8C89;
   --wood: #8B5A2B;
   --slate: #1A1A1A;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 * {
@@ -106,6 +110,48 @@ body {
 .vertical-rl {
   writing-mode: vertical-rl;
   text-orientation: mixed;
+}
+
+/* ======= Our Work (Instagram Reels) Section ======= */
+.reel-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.reel-item {
+  flex: 0 0 285px;
+  min-height: 500px;
+}
+
+.reel-video-wrap {
+  overflow: hidden;
+  height: 500px;
+  width: 100%;
+  max-width: 285px;
+  margin: 0 auto;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.35);
+}
+
+.reel-item iframe {
+  width: 410px;
+  height: 570px;
+  border: none;
+  border-radius: 16px;
+  transform: translateY(-55px);
+  pointer-events: auto;
+  left: -60px;
+  position: relative;
+}
+
+@media (max-width: 575px) {
+  .reel-item {
+    flex: 0 0 100%;
+    max-width: 285px;
+  }
 }
 
 @layer base {

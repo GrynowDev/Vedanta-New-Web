@@ -31,7 +31,7 @@ export const MEDIA = {
   villaExterior2: BROCHURE.villaDay,
   livingRoom1: BROCHURE.greatRoom,
   livingRoom2: BROCHURE.livingFireplace,
-  jacuzzi1: BROCHURE.conservatory,
+  jacuzzi1: "/outdoor-jacuzzi-soaks.png",
   jacuzzi2: BROCHURE.bedroomSuite,
   yoga: "https://images.unsplash.com/photo-1524863479829-916d8e77f114?auto=format&fit=crop&w=1600&q=80",
   spa: "https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1600&q=80",
@@ -43,6 +43,8 @@ export const MEDIA = {
   snowValley: "/Homepage/kufri-winter/winter1.jpg",
   bonfire:
     "https://images.unsplash.com/photo-1475619690928-c99d5b968d3c?auto=format&fit=crop&w=1600&q=80",
+  digitalDetox: "/available-now-digital-detox-evenings.png",
+  ayurvedicTherapies: "/himalayan-shirodhara.png",
   library: BROCHURE.conservatory,
   interiorDetail: BROCHURE.bedroomSuite,
   breakfast: BROCHURE.kitchen,
@@ -1141,9 +1143,737 @@ export const CONTACT = {
   email: "concierge@vedantakufri.com",
   address:
     "Vedanta Villas, Village and Post Office Cheog, Tehsil Theog, Shimla, Himachal Pradesh, pin code 171209",
+  instagram: "",
+  facebook: "",
+  linkedin: "",
+  youtube: "",
 };
 
+// Instagram reel IDs shown in the homepage "Our Work" section
+export const INSTAGRAM_REELS = [
+  { id: "Db2puawzMQi" },
+  { id: "DdTxJ0YTWk5" },
+  { id: "DdO3V9CTVpz" },
+  { id: "DcoHvM0TGj4" },
+
+];
+
+// ---------------------------------------------------------------------------
+// APARTMENTS — Vedanta Residences (serviced apartments within the same gated
+// Kufri community as the villas, for shorter stays and smaller parties)
+// ---------------------------------------------------------------------------
+
+const U = (id, params = "w=1600&q=80") =>
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&${params}`;
+
+export const APARTMENT_MEDIA = {
+  hero: U("photo-1598928506311-c55ded91a20c"),
+  livingRoom: U("photo-1598928506311-c55ded91a20c"),
+  bedroom: U("photo-1522708323590-d24dbb6b0267"),
+  kitchenette: U("photo-1556911220-e15b29be8c8f"),
+  balconyView: U("photo-1502672260266-1c1ef2d93688"),
+  workCorner: U("photo-1554995207-c18c203602cb"),
+  bathroom: U("photo-1584622650111-993a426fbf0a"),
+  building: U("photo-1449844908441-8829872d2607"),
+  dining: U("photo-1615873968403-89e068629265"),
+  readingNook: U("photo-1489171078254-c3365d6e359f"),
+  entrance: U("photo-1618221469555-7f3ad97540d6"),
+  twoBedLiving: U("photo-1571508601891-ca5e7a713859"),
+  studioLayout: U("photo-1560448204-e02f11c3d0e2"),
+};
+
+export const APARTMENTS = [
+  {
+    slug: "studio-residence",
+    name: "The Studio Residence",
+    img: APARTMENT_MEDIA.studioLayout,
+    view: "Forest-Facing",
+    description:
+      "A compact, self-contained residence for solo travellers and couples. One well-planned room that folds a bedroom, sitting corner and kitchenette into a single warm space, with a private balcony facing the deodars.",
+    bedrooms: "Studio (1 sleeping area)",
+    guests: "Up to 2 guests",
+    price: "₹6,500/night onwards",
+    features: [
+      "Private balcony",
+      "Compact kitchenette",
+      "Work corner",
+      "Smart TV & Wi-Fi",
+    ],
+  },
+  {
+    slug: "one-bedroom-residence",
+    name: "The One-Bedroom Residence",
+    img: APARTMENT_MEDIA.livingRoom,
+    view: "Valley-Facing",
+    description:
+      "A separate bedroom and living room give this residence room to breathe. Suits couples on a longer break or a solo guest who wants space to spread out, with a proper kitchen for cooking your own meals.",
+    bedrooms: "1 Bedroom",
+    guests: "Up to 3 guests",
+    price: "₹9,500/night onwards",
+    features: [
+      "Separate living room",
+      "Full kitchen",
+      "Valley-facing balcony",
+      "Washer & dryer",
+    ],
+  },
+  {
+    slug: "two-bedroom-residence",
+    name: "The Two-Bedroom Residence",
+    img: APARTMENT_MEDIA.twoBedLiving,
+    view: "Mountain-Facing",
+    description:
+      "Two bedrooms around a shared living and dining area, built for small families or two couples travelling together who want privacy without booking an entire villa. A fireplace keeps the living room warm through winter.",
+    bedrooms: "2 Bedrooms",
+    guests: "Up to 5 guests",
+    price: "₹13,500/night onwards",
+    features: [
+      "Fireplace lounge",
+      "Two full bathrooms",
+      "Dining nook",
+      "Mountain-facing balcony",
+    ],
+  },
+];
+
+export const APARTMENT_AMENITY_GROUPS = [
+  {
+    title: "In-Residence Comfort",
+    items: [
+      "Private balcony with a forest or valley outlook",
+      "Smart TV, high-speed Wi-Fi and a dedicated work corner",
+      "Centrally heated in winter, ventilated through summer",
+      "Housekeeping on a set schedule, with on-request visits",
+    ],
+  },
+  {
+    title: "Kitchen & Dining",
+    items: [
+      "Kitchenette or full kitchen depending on residence type",
+      "Refrigerator, induction hob, microwave and RO water",
+      "Basic cookware and crockery provided",
+      "In-house cook and grocery runs available on request",
+    ],
+  },
+  {
+    title: "Finishes & Fittings",
+    items: [
+      "Engineered wood flooring and stone-clad bathrooms",
+      "Fenesta UPVC double-glazed windows for insulation and quiet",
+      "Keyless entry with a video door phone",
+      "Geyser, chimney and modular fittings throughout",
+    ],
+  },
+  {
+    title: "Across The Community",
+    items: [
+      "Same gated Kufri community as the Vedanta villas",
+      "Three-tier security, CCTV surveillance and doctor-on-call",
+      "Free Wi-Fi, grocery store on site and a market within 500 m",
+      "Shared yoga site, meditation point, jogging track and bonfire space",
+      "Gated parking, with a golf cart to move around the township",
+    ],
+  },
+];
+
+export const APARTMENT_SUITS = [
+  "Couples wanting a quieter, self-contained stay without a full villa",
+  "Solo travellers and remote workers on a mountain workation",
+  "Short business retreats and small teams",
+  "Guests who prefer a compact, low-maintenance base to explore Kufri and Shimla",
+  "Extended stays where the scale of a full villa isn't needed",
+];
+
+export const APARTMENT_FAQS = [
+  {
+    q: "What Is The Difference Between A Villa And An Apartment At Vedanta?",
+    a: "Villas are booked whole — an entire private residence with a cook and lawn. Apartments are smaller, self-contained residences within the same gated community, built for one to five guests who don't need a full villa's scale.",
+  },
+  {
+    q: "Is The Apartment Serviced?",
+    a: "Yes. Housekeeping runs on a set schedule, with a cook and grocery runs available on request, the same as at the villas.",
+  },
+  {
+    q: "Does The Apartment Have A Kitchen?",
+    a: "The Studio Residence has a kitchenette; the One and Two-Bedroom Residences have a full kitchen with a hob, refrigerator and basic cookware.",
+  },
+  {
+    q: "Is There A Minimum Stay For Apartments?",
+    a: "A two-night minimum applies on weekends and in peak season. Mid-week and extended stays can be more flexible — ask when you enquire.",
+  },
+  {
+    q: "Is Parking Included?",
+    a: "Yes, gated parking is available within the community. Let us know your vehicle count when you book.",
+  },
+  {
+    q: "What Are The Check-In And Check-Out Times?",
+    a: "Standard check-in is 2:00 PM and check-out is 11:00 AM. Early check-in or late check-out can be arranged on request, subject to availability.",
+  },
+  {
+    q: "Are Apartments Suitable For Solo Travellers?",
+    a: "Yes — the Studio Residence in particular is built for solo stays, with the same on-site security and doctor-on-call cover as the rest of the community.",
+  },
+];
+
+// ---------------------------------------------------------------------------
+// WELLNESS — Vedanta Wellness (nature-based wellness available today, with a
+// dedicated spa and therapy programme in development)
+// ---------------------------------------------------------------------------
+
+export const WELLNESS_PROGRAMS = [
+  {
+    title: "Forest Therapy",
+    status: "Available now",
+    img: BROCHURE.forestMist,
+    text: "Guided shinrin-yoku immersions among ancient deodars — slow, deliberate walks that lower heart rate and quiet the mind.",
+  },
+  {
+    title: "Sunrise Yoga",
+    status: "Available now",
+    img: MEDIA.yoga,
+    text: "A dedicated yoga site facing the valley, best used at first light when the mist is still on the pines.",
+  },
+  {
+    title: "Guided Meditation",
+    status: "Available now",
+    img: "/guided-meditation.png",
+    text: "A quiet meditation point set apart from the residences, for guests who want stillness without a schedule.",
+  },
+  {
+    title: "Outdoor Jacuzzi Soaks",
+    status: "Available now",
+    img: MEDIA.jacuzzi1,
+    text: "Each villa's terrace jacuzzi, best used after dark with the temperature well below freezing outside.",
+  },
+  {
+    title: "Digital Detox Evenings",
+    status: "Available now",
+    img: MEDIA.digitalDetox,
+    text: "Bonfire hours with no screens by design — firelight, conversation and a sky full of stars instead.",
+  },
+  {
+    title: "Himalayan Spa Rituals",
+    status: "Coming soon",
+    img: U("photo-1544161515-4ab6ce6db874"),
+    text: "Dedicated therapy rooms drawing on Himalayan and Ayurvedic traditions, currently in development at Vedanta.",
+  },
+  {
+    title: "Ayurvedic Therapies",
+    status: "Coming soon",
+    img: MEDIA.ayurvedicTherapies,
+    text: "Consultation-led treatments using traditional oils and techniques, part of the planned wellness retreat.",
+  },
+  {
+    title: "Salt Room & Steam",
+    status: "Coming soon",
+    img: U("photo-1570172619644-dfd03ed5d881"),
+    text: "A Himalayan salt room and steam facility planned alongside the spa, for guests staying multiple nights.",
+  },
+];
+
+export const WELLNESS_FACILITIES = [
+  {
+    title: "Valley-Facing Yoga Site",
+    text: "An open-air platform set up for sunrise and sunset practice.",
+    img: MEDIA.yoga,
+  },
+  {
+    title: "Meditation Point",
+    text: "A quiet clearing away from the residences, built for sitting practice.",
+    img: U("photo-1489171078254-c3365d6e359f"),
+  },
+  {
+    title: "Forest Trails",
+    text: "Cedar and oak trails through the estate, good for slow walking meditation.",
+    img: BROCHURE.forestMist,
+  },
+  {
+    title: "The Conservatory",
+    text: "A glass-walled room for quiet reading or unwinding out of the cold.",
+    img: BROCHURE.conservatory,
+  },
+  {
+    title: "Terrace Jacuzzi",
+    text: "A private outdoor jacuzzi on every villa's upper terrace.",
+    img: MEDIA.jacuzzi2,
+  },
+  {
+    title: "Bonfire & Stargazing Lawn",
+    text: "An open lawn kept clear of light pollution after dark.",
+    img: MEDIA.nightSky,
+  },
+];
+
+export const WELLNESS_SUITS = [
+  "Guests seeking a genuine digital detox and a slower pace",
+  "Anyone recovering from a demanding work stretch or burnout",
+  "Couples wanting quiet, screen-free time together",
+  "Small groups planning a yoga or wellness-focused retreat",
+  "Travellers curious about nature-based therapies like forest bathing",
+];
+
+export const WELLNESS_FAQS = [
+  {
+    q: "Is The Spa Open Yet?",
+    a: "Vedanta's dedicated spa and therapy rooms are currently in development. Until then, forest therapy, the yoga site, the meditation point and each villa's terrace jacuzzi are available to every guest.",
+  },
+  {
+    q: "Do I Need To Book Wellness Sessions In Advance?",
+    a: "Guided sessions such as sunrise yoga or forest walks are best requested at the time of booking so we can arrange a guide. Facilities like the yoga site and meditation point are open to use freely during your stay.",
+  },
+  {
+    q: "Are Therapists Or Instructors Available On Site?",
+    a: "Yoga and meditation guides can be arranged on request, subject to availability. Spa therapists will be part of the wellness retreat once it opens.",
+  },
+  {
+    q: "Can We Plan A Group Wellness Retreat At Vedanta?",
+    a: "Yes. Multiple villas can be booked together for small group retreats, with shared use of the yoga site, meditation point and communal outdoor spaces. Tell us your group size and goals when you enquire.",
+  },
+  {
+    q: "Is Wellness Access Included In The Tariff?",
+    a: "Use of the yoga site, meditation point, forest trails and terrace jacuzzi is included with every stay. Guided sessions and future spa therapies are arranged separately.",
+  },
+  {
+    q: "What Should I Bring For Yoga And Meditation Sessions?",
+    a: "A yoga mat and comfortable layered clothing — mornings are cold at altitude even when the day warms up. Mats can also be arranged on request.",
+  },
+];
+
+// ---------------------------------------------------------------------------
+// RESIDENCES PAGE (redesign) — /luxury-villas-in-kufri
+// ---------------------------------------------------------------------------
+
+export const RESIDENCE_PAGE_MEDIA = {
+  hero: "/redesidence-hero.png",
+  introImage: BROCHURE.greatRoom,
+  architectureImage: BROCHURE.villaDay,
+  floorPlan: BROCHURE.floorGround,
+  locationImage: BROCHURE.estateAerial,
+  ctaBackground: BROCHURE.villaTwilight,
+};
+
+export const RESIDENCE_STATS = [
+  { value: "07", label: "Private Residences" },
+  { value: "8,500", label: "Feet Elevation" },
+  { value: "5,500", label: "Sq. Ft. Villa Area" },
+  { value: "1,800", label: "Sq. Ft. Private Lawn" },
+];
+
+export const RESIDENCE_COLLECTION = [
+  {
+    slug: "cedar-crest",
+    img: BROCHURE.villaTwilight,
+    tag: "Residence 01 · Mountain-facing",
+    name: "Cedar Crest",
+    text: "A mountain-facing residence with a generous private lawn and wide views across the pines.",
+    meta: ["5 Bedrooms", "5 Bathrooms", "Up to 10 Guests"],
+  },
+  {
+    slug: "pine-haven",
+    img: BROCHURE.forestMist,
+    tag: "Residence 02 · Forest-facing",
+    name: "Pine Haven",
+    text: "Tucked toward the forest edge, surrounded by cedar shade and cooler mountain mornings.",
+    meta: ["5 Bedrooms", "5 Bathrooms", "Up to 10 Guests"],
+  },
+  {
+    slug: "valley-house",
+    img: BROCHURE.estateAerial,
+    tag: "Residence 03 · Valley-facing",
+    name: "Valley House",
+    text: "Open valley views from the living floors and balconies, designed for slow mornings and long evenings.",
+    meta: ["5 Bedrooms", "5 Bathrooms", "Up to 10 Guests"],
+  },
+  {
+    slug: "deodar-nest",
+    img: BROCHURE.livingFireplace,
+    tag: "Residence 04 · Forest-facing",
+    name: "Deodar Nest",
+    text: "Calm interiors framed by deodar cover with a private lawn designed for family evenings.",
+    meta: ["5 Bedrooms", "5 Bathrooms", "Up to 10 Guests"],
+  },
+];
+
+export const RESIDENCE_FEATURES = [
+  {
+    title: "Double-Height Living",
+    text: "Generous living spaces designed to bring natural light, mountain views and a sense of openness indoors.",
+  },
+  {
+    title: "Private Lawns",
+    text: "Approximately 1,800 sq.ft of personal outdoor space for gatherings, children and quiet afternoons.",
+  },
+  {
+    title: "Private Lift",
+    text: "A six-person passenger lift connects all three levels of each residence.",
+  },
+  {
+    title: "Fireside Living",
+    text: "Fireplaces create warm, intimate spaces for winter evenings in the mountains.",
+  },
+  {
+    title: "Private Bar Lounge",
+    text: "An elegant space designed for conversations, celebrations and relaxed evenings.",
+  },
+  {
+    title: "Glass Conservatory",
+    text: "A light-filled retreat where the changing Himalayan weather becomes part of the experience.",
+  },
+];
+
+export const RESIDENCE_ARCHITECTURE = [
+  "Italian & Turkish stone finishes",
+  "Engineered wood living spaces",
+  "Full-height teakwood wardrobes",
+  "Double-glazed Fenesta windows",
+  "Kohler bathroom fittings",
+  "Earthquake-resistant RCC structure",
+  "Mitsubishi VRF climate system",
+];
+
+export const RESIDENCE_LIFESTYLE = [
+  {
+    title: "Slow Mornings",
+    text: "Coffee, cold air and a sky that takes its time.",
+    img: "/slow-mornings.png",
+  },
+  {
+    title: "Forest Walks",
+    text: "Trails beneath cedar and pine, moments away from home.",
+    img: "/forest-walks.png",
+  },
+  {
+    title: "Mountain Nights",
+    text: "Bonfires, conversations and skies filled with stars.",
+    img: "/mountain-nights.png",
+  },
+];
+
+export const RESIDENCE_PAGE_FAQS = [
+  {
+    q: "How many residences are there at Vedanta?",
+    a: "Vedanta is planned as an intimate collection of seven private Himalayan residences.",
+  },
+  {
+    q: "How large are the residences?",
+    a: "Each villa is approximately 5,500 sq.ft across three levels, with an approximately 1,800 sq.ft private lawn.",
+  },
+  {
+    q: "What amenities are included?",
+    a: "Amenities include private lawns, fireplaces, private lifts, gaming and library lounges, glass conservatories, parking, bonfire areas and community facilities.",
+  },
+  {
+    q: "Where is Vedanta located?",
+    a: "Vedanta is located in Kufri, Himachal Pradesh, approximately 20 km from Shimla.",
+  },
+  {
+    q: "Can I schedule a private visit?",
+    a: "Yes. Contact our team to arrange a private property visit and receive detailed information about the residences.",
+  },
+];
+
+// Shared distance table — used on both the Residences and Apartments pages
+export const LOCATION_DISTANCES = [
+  { place: "Kufri", distance: "4 Km" },
+  { place: "Kufri Fun World", distance: "5 Km" },
+  { place: "Shimla", distance: "20 Km" },
+  { place: "Shimla Railway Station", distance: "22 Km" },
+  { place: "Shimla Airport", distance: "37 Km" },
+];
+
+// ---------------------------------------------------------------------------
+// APARTMENTS PAGE (redesign) — /luxury-apartments-in-kufri
+// ---------------------------------------------------------------------------
+
+export const APARTMENT_PAGE_MEDIA = {
+  hero: BROCHURE.greatRoom,
+  introImage: BROCHURE.conservatory,
+  interiorImage: BROCHURE.bedroomSuite,
+  floorPlan: BROCHURE.floorFirst,
+  viewImage: BROCHURE.estateAerial,
+  locationImage: BROCHURE.forestMist,
+  ctaBackground: BROCHURE.villaDay,
+};
+
+export const APARTMENT_COLLECTION = [
+  {
+    slug: "studio",
+    img: BROCHURE.bedroomStone,
+    tag: "Apartment Collection",
+    name: "Studio",
+    text: "An intimate mountain retreat designed for compact, comfortable luxury.",
+    config: "To Be Announced",
+  },
+  {
+    slug: "two-bedroom",
+    img: BROCHURE.livingFireplace,
+    tag: "Apartment Collection",
+    name: "2 Bedroom",
+    text: "A balanced layout designed for couples and small families seeking a refined mountain home.",
+    config: "To Be Announced",
+  },
+  {
+    slug: "three-bedroom",
+    img: BROCHURE.greatRoom,
+    tag: "Apartment Collection",
+    name: "3 Bedroom",
+    text: "Generous living spaces created for families who want more room to gather and unwind.",
+    config: "To Be Announced",
+  },
+];
+
+export const APARTMENT_FEATURES = [
+  {
+    title: "Mountain Views",
+    text: "Large openings designed to bring the Himalayan landscape closer to everyday living.",
+  },
+  {
+    title: "Private Balcony",
+    text: "Step outside for fresh mountain air, morning coffee and uninterrupted views.",
+  },
+  {
+    title: "Modern Kitchen",
+    text: "Practical, elegant kitchens designed for everyday cooking and entertaining.",
+  },
+  {
+    title: "Premium Finishes",
+    text: "Carefully selected materials and fittings create an understated luxury.",
+  },
+  {
+    title: "Dedicated Parking",
+    text: "Convenient parking planned within the development.",
+  },
+  {
+    title: "Gated Community",
+    text: "A thoughtfully planned environment designed around security and peace of mind.",
+  },
+];
+
+export const APARTMENT_INTERIOR_LIST = [
+  "Warm natural material palette",
+  "Premium stone finishes",
+  "Engineered wood flooring",
+  "Expansive windows",
+  "Contemporary kitchens",
+  "Refined bathroom finishes",
+];
+
+export const APARTMENT_LIFESTYLE = [
+  {
+    title: "Slow Mornings",
+    text: "Coffee, cold air and mountain light.",
+    img: BROCHURE.kitchen,
+  },
+  {
+    title: "Forest Walks",
+    text: "Cedar, pine and trails close to home.",
+    img: BROCHURE.forestMist,
+  },
+  {
+    title: "Mountain Days",
+    text: "Explore Kufri at your own pace.",
+    img: BROCHURE.estateAerial,
+  },
+  {
+    title: "Quiet Evenings",
+    text: "Long conversations beneath the stars.",
+    img: BROCHURE.villaTwilight,
+  },
+];
+
+export const APARTMENT_PAGE_FAQS = [
+  {
+    q: "What apartment configurations are available?",
+    a: "The apartment configurations shown on this page are placeholders for the planned inventory. Please contact the Vedanta team for the latest approved configurations and availability.",
+  },
+  {
+    q: "Are the apartments suitable as holiday homes?",
+    a: "The apartments are envisioned as refined mountain homes suitable for personal retreats, family stays and second-home living.",
+  },
+  {
+    q: "Where is Vedanta located?",
+    a: "Vedanta is located in Kufri, Himachal Pradesh, approximately 20 km from Shimla.",
+  },
+  {
+    q: "Can I schedule a site visit?",
+    a: "Yes. Contact our team to arrange a private visit and receive the latest project information.",
+  },
+  {
+    q: "Can I receive the apartment brochure?",
+    a: "Yes. Submit an enquiry and our team can share the latest brochure and approved apartment details.",
+  },
+];
+
 export const BLOGS = [
+  {
+    slug: "top-pet-freindly-villas-in-kufri",
+    title: "Top 5 Pet-Friendly Villas in Kufri, Shimla (2026 Guide)",
+    excerpt:
+      "Traveling to Kufri with a dog? Here are the 5 Vedanta villas best suited to pet owners, ranked by lawn space and walking access, plus what to know about altitude before you go.",
+    category: "Stay",
+    date: "2026-09-16",
+    readTime: "9 min read",
+    cover: BROCHURE.villaDay,
+    content: [
+      "Most \"pet-friendly\" listings in Kufri mean one thing: nobody will stop you from bringing your dog. They rarely mean the property was actually built with a dog in mind: enough enclosed outdoor space to be off-lead safely, a walking route that doesn't require a car, or enough distance from the next room that barking isn't a problem for anyone.",
+      "In India specifically, the share of travelers planning leisure trips with pets rose from 4% in 2024 to 11% in 2025, and Booking.com recorded nearly 15 million global searches for pet-friendly accommodation over the same year (Trav Talk India, citing Booking.com, 2025). Demand is real. Genuinely well-suited properties are still rare.",
+      "This guide ranks the five villas in Kufri at Vedanta best suited to guests traveling with a dog, based on private lawn access, terrain, and quiet, plus what to actually prepare for at 8,500 feet.",
+      {
+        h3: "Key Takeaways",
+      },
+      {
+        list: [
+          "Kufri's cool climate and low-traffic forest trails suit dogs better than crowded hill towns; each Vedanta residence has its own private ~1,800 sq.ft lawn, which is the real differentiator over a hotel room.",
+          "Deodar Nest ranks #1 for the most enclosed off-lead space; Mistwood is the pick for wet or cold-weather trips thanks to its glass conservatory.",
+          "93% of Indian travelers bringing a pet prefer road trips over flights (56%) (Trav Talk India, citing Booking.com, 2025). Plan the drive up from Delhi or Chandigarh with rest stops, not a flight into Shimla.",
+          "This ranking is based on lawn, terrain, and quiet, all confirmed from Vedanta's own property specs. Pet policy itself (restrictions, fees) isn't published anywhere yet, so confirm it at enquiry; see the note below.",
+        ],
+      },
+      {
+        note: "Before you book: this list ranks the five residences best suited to a dog by space and terrain. That part is drawn directly from Vedanta's published villa specs. Whether pets are permitted, and under what conditions, isn't published on the villa pages as of this writing. Confirm that directly with Vedanta's concierge team when you enquire, before assuming any villa on this list accepts pets.",
+      },
+      {
+        h2: "Why Kufri Actually Suits Dogs",
+      },
+      "Kufri sits at roughly 8,500 feet with forest cover and orchard trails that see far less foot traffic than Manali or central Shimla, a real advantage for a dog that isn't used to crowds. The climate stays cool for most of the year, which matters more than owners often realize: heatstroke risk during transport and midday walks is one of the more common reasons a hill-station trip goes wrong for a pet, and Kufri's elevation mostly removes that problem outside of peak summer afternoons.",
+      "That said, \"quiet forest trails\" and \"actually good for a dog\" aren't automatically the same thing once you factor in where you're staying. A shared hotel corridor or a room stacked above other guests puts the same constraints on a traveling dog that a crowded street does.",
+      {
+        h2: "What \"Pet-Friendly\" Should Actually Mean in a Private Villa",
+      },
+      "Real pet-friendliness in a rental context comes down to three things: private enclosed outdoor space, distance from other guests, and easy indoor-outdoor movement so a dog isn't confined to one room. A hotel with a \"pets allowed\" tag can offer none of these.",
+      "This is also where the market is already moving. Airbnb reported a 35% year-over-year increase in pet-night stays and a 30% rise in pet-welcoming listings in 2024 (IBEF, 2025). Private rentals, not hotel rooms, are absorbing most of the growth in pet travel. Every residence in this list shares the same private ~1,800 sq.ft lawn, which is the baseline that makes a villa stay workable for a dog in the first place. What separates them is terrain and how that lawn is actually used.",
+      {
+        caption:
+          "Chart — How Indian Pet Owners Travel. Source: Booking.com data, reported by Trav Talk India, 2025.",
+      },
+      {
+        h2: "The Ranking: 5 Villas Best Suited to Pet Owners",
+      },
+      "All eight residences at Vedanta share the same footprint: 5 bedrooms, 5 bathrooms, an in-house cook, a bonfire area, and a private lawn of roughly 1,800 sq.ft. The five below are ranked specifically for pet owners, based on terrain, walking access, and how much separation the lawn gives from the road and neighboring villas, not on amenities that differ, because on paper, they don't.",
+      {
+        h3: "1. Deodar Nest: Best for Off-Lead Time on a Quiet Lawn",
+      },
+      "Deodar Nest's biggest advantage is what it doesn't have: nearby noise. Framed by deodar cover and described by Vedanta as \"quiet even when the estate is full,\" it's the safest pick on this list for a dog that needs room to actually run rather than stay leashed the whole stay.",
+      "Why it's great: The lawn sits shaded under deodar trees, which keeps it cooler through the day, useful for a breed that overheats easily. The bonfire area doubles as an evening gathering spot once the dog has had its exercise for the day.",
+      "Best for: Owners of a high-energy dog that needs off-lead space more than it needs proximity to hiking trails.",
+      {
+        h3: "2. Pine Haven: Best for Cool-Morning Forest Walks",
+      },
+      "Pine Haven sits toward the forest edge, with cedar shade over the lawn and noticeably cooler mornings than the valley-facing residences. For dogs that struggle in direct sun, this is the pick.",
+      "Why it's great: Proximity to tree cover means shaded walking routes are available straight from the property, not a drive away. Mornings here run several degrees cooler, which matters more for a dog's comfort than it does for a person's.",
+      "Best for: Early-riser owners who want a walk before breakfast without needing the car.",
+      {
+        h3: "3. Orchard Edge: Best for a Daily Walking Loop",
+      },
+      "Orchard Edge is described as being \"steps from orchard walks,\" which, for a dog, means an actual repeatable route rather than a one-time scenic stop. This is the single most requested feature among pet-traveling guests generally: a place to walk the same loop twice a day without loading into a car.",
+      "Why it's great: The orchard paths nearby double as low-traffic dog-walking routes, and the \"outdoors without a long drive\" framing applies just as well to a dog's twice-daily walk as it does to a family outing.",
+      "Best for: Longer stays where a consistent daily routine matters more than dramatic mountain views.",
+      {
+        h3: "4. Cedar Crest: Best for Longer Stays with a Dog",
+      },
+      "Cedar Crest has the widest private lawn framing in the collection and is explicitly built, per Vedanta, \"for long family stays and quiet group weekends,\" the same qualities that make a multi-day stay easier on a dog that needs a settled routine rather than a new environment every night.",
+      "Why it's great: Mountain-facing with evening light across the pines, plus a bonfire area for group evenings. The scale of the property means a dog has room to settle in rather than stay confined.",
+      "Best for: A week-long stay, or a group trip where the dog is one of several guests needing space.",
+      {
+        h3: "5. Mistwood: Best for Wet or Cold-Weather Trips",
+      },
+      "Mistwood is the only residence on this list with a glass conservatory, which matters more than it sounds: when Kufri's mist or a monsoon shower cuts a walk short, it gives both dog and owner a comfortable indoor-outdoor space instead of being confined to a bedroom.",
+      "Why it's great: Forest-facing and quieter, with the conservatory extending usable space through weather that would otherwise end outdoor time early. Vedanta positions it as suited to monsoon and winter stays specifically.",
+      "Best for: Trips planned in the monsoon window or deep winter, when weather is the main variable.",
+      {
+        h2: "How These Five Compare",
+      },
+      {
+        table: {
+          headers: ["Villa", "Best For", "Lawn", "Standout Feature", "Guests"],
+          rows: [
+            [
+              "Deodar Nest",
+              "Off-lead space, quiet",
+              "~1,800 sq.ft, deodar-shaded",
+              "Furthest from estate noise",
+              "Up to 10",
+            ],
+            [
+              "Pine Haven",
+              "Cool-morning walks",
+              "~1,800 sq.ft, forest edge",
+              "Cedar shade, cooler mornings",
+              "Up to 10",
+            ],
+            [
+              "Orchard Edge",
+              "Daily walking loop",
+              "~1,800 sq.ft",
+              "Steps from orchard paths",
+              "Up to 10",
+            ],
+            [
+              "Cedar Crest",
+              "Longer multi-day stays",
+              "~1,800 sq.ft, widest framing",
+              "Bonfire area, mountain views",
+              "Up to 10",
+            ],
+            [
+              "Mistwood",
+              "Wet/cold-weather trips",
+              "~1,800 sq.ft, forest-facing",
+              "Glass conservatory",
+              "Up to 10",
+            ],
+          ],
+        },
+      },
+      {
+        h2: "What to Prepare Before Bringing Your Pet to Kufri",
+      },
+      "The part owners tend to underestimate isn't paperwork — it's altitude and cold. The part they overestimate is how they'll get there.",
+      "Pet-related flight and accommodation bookings in India rose between 26% and 43% year-over-year in FY25, with MakeMyTrip alone reporting a 43% rise in pet-friendly accommodation bookings in the first four months of 2025 and Air India flying over 7,000 pets (a 33.7% increase) over the same fiscal year (IBEF, 2025). In practice, that growth is showing up on the road far more than in the air: 93% of Indian travelers bringing a pet favor road trips, against just 56% who fly (Trav Talk India, citing Booking.com, 2025).",
+      {
+        caption:
+          "Chart — Pet-Friendly Booking Growth, FY25 (YoY). Source: IBEF, 2025, secondary research, with figures compiled from airline and travel-platform disclosures.",
+      },
+      "For the trip itself: carry your pet's rabies vaccination card, and a vet fitness certificate if you're driving across state lines. Plan for a slower first day once you arrive: thinner air and colder nights at 8,500 feet affect pets more than most owners expect, and lethargy or reduced appetite on day one is a signal to ease off, not push through. If you're driving up from Delhi or Chandigarh, budget rest stops every two to three hours for water and a short walk, the same way you would for a young child.",
+      "Once you're settled, the estate's own forest walks and orchard trails are worth building the trip around rather than treating as an afterthought. They're the actual reason a private villa works better here than a hotel room does.",
+      {
+        h2: "How We Selected These Five",
+      },
+      "Vedanta's collection includes eight residences with identical specifications on paper: 5 bedrooms, 5 bathrooms, a private ~1,800 sq.ft lawn, an in-house cook, and a bonfire area. Since amenities don't differentiate them, we ranked the five above using three criteria instead:",
+      {
+        list: [
+          "Terrain and shade: forest or orchard proximity, which affects walking routes and heat exposure",
+          "Distance and quiet: how enclosed and separated the lawn feels from neighboring villas and the estate road",
+          "Weather resilience: whether the villa offers usable indoor-outdoor space when it rains or turns cold",
+        ],
+      },
+      "This is an editorial ranking based on Vedanta's own published property descriptions, not a hands-on comparison against outside properties. For that, see [how a private villa compares to a hotel stay in Kufri](/blogs/where-to-stay-in-kufri) generally. No villa on this list paid for placement; all five are part of the same collection.",
+      {
+        h2: "Frequently Asked Questions",
+      },
+      {
+        h3: "Which Vedanta villa is best for a dog that needs a lot of space to run?",
+      },
+      "Deodar Nest. Its lawn framing and distance from other guests make it the safest option for off-lead time, based on Vedanta's own property descriptions.",
+      {
+        h3: "Is Kufri's altitude safe for dogs?",
+      },
+      "Generally yes for a healthy adult dog, provided the first day is slower than the rest of the trip. Watch for lethargy, appetite loss, or rapid breathing in the first 24 hours at altitude, and treat any of those as a reason to rest rather than push on with sightseeing.",
+      {
+        h3: "What documents do I need to bring a dog to Himachal Pradesh?",
+      },
+      "An up-to-date rabies vaccination card is the baseline, and a recent vet fitness certificate is commonly requested for interstate road travel. Requirements can vary by mode of transport, so confirm current rules with your vet or the relevant transport provider before you travel.",
+      {
+        h3: "Are pets allowed at all five villas, and are there restrictions?",
+      },
+      "As noted above: this ranking covers which villas suit a dog best by space and terrain, not a confirmed pet policy. Ask Vedanta's concierge team directly when you enquire about breed or size restrictions and any additional fees.",
+      {
+        h2: "Book a Pet-Friendly Villa in Kufri",
+      },
+      "If you're traveling with a dog, Deodar Nest, Pine Haven, and Orchard Edge are the strongest starting points for a first enquiry, depending on whether your priority is off-lead space, cool-weather walks, or a daily routine. For a longer stay or a group trip, Cedar Crest gives everyone, pet included, more room to settle in.",
+      "[Enquire about dates](/contact) for your villa, browse the [full collection of villas in Kufri](/luxury-villas-in-kufri), or see [where else to stay in Kufri](/blogs/where-to-stay-in-kufri) if your group's needs go beyond what's covered here.",
+    ],
+  },
   {
     slug: "where-to-stay-in-kufri",
     title: "Where to Stay in Kufri: Villas, Hotels, Homestays and Resorts Compared",

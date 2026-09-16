@@ -6,6 +6,8 @@ import { Menu, X } from "lucide-react";
 
 const LINKS = [
   { label: "Residences", to: "/luxury-villas-in-kufri" },
+  { label: "Apartments", to: "/luxury-apartments-in-kufri" },
+  { label: "Wellness Retreat", to: "/wellness-retreat-in-kufri" },
   { label: "Gallery", to: "/gallery" },
   { label: "Blog", to: "/blogs" },
 ];

@@ -1,0 +1,616 @@
+.page {
+  --navy: #12241d;
+  --navy-light: #1a362d;
+  --cream: #f3efe2;
+  --white: #f9f6f0;
+  --gold: #d4af37;
+  --gold-light: #c4a878;
+  --text: #1c221e;
+  --muted: #5c6b5c;
+  --border: rgba(28, 34, 30, 0.14);
+  --serif: "Cormorant Garamond", serif;
+  --sans: "Inter", sans-serif;
+
+  font-family: var(--sans);
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+}
+
+.page,
+.page * {
+  box-sizing: border-box;
+}
+
+.page img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.page a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.page button {
+  font-family: inherit;
+}
+
+.page h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(45px, 5vw, 70px);
+  line-height: 1;
+  color: var(--navy);
+}
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: var(--white);
+  background:
+    linear-gradient(90deg, rgba(18, 36, 29, 0.82), rgba(18, 36, 29, 0.3)),
+    url("/redesidence-hero.png")
+    center/cover;
+}
+
+.heroContent {
+  width: min(1180px, 90%);
+  margin: auto;
+  padding-top: 130px;
+}
+
+.eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  color: var(--gold-light);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+
+.badgeNew {
+  display: inline-flex;
+  align-items: center;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 10px;
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.badgeSoon {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(249, 246, 240, 0.5);
+  color: var(--white);
+  letter-spacing: 2px;
+  font-size: 10px;
+  padding: 3px 11px;
+  border-radius: 999px;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(60px, 8vw, 110px);
+  line-height: 0.9;
+  font-weight: 500;
+  max-width: 850px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin-top: 30px;
+  font-size: 17px;
+  font-weight: 300;
+  color: rgba(249, 246, 240, 0.85);
+}
+
+.heroButtons {
+  display: flex;
+  gap: 15px;
+  margin-top: 38px;
+}
+
+.btn {
+  padding: 14px 27px;
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btnGold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btnOutline {
+  border: 1px solid rgba(249, 246, 240, 0.55);
+  color: var(--white);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* INTRO */
+
+.intro {
+  padding: 130px 0;
+  background: var(--cream);
+}
+
+.introGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.sectionLabel {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: var(--gold);
+  font-size: 11px;
+  margin-bottom: 18px;
+}
+
+.introText p {
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.introImage {
+  height: 600px;
+}
+
+.introImage img {
+  height: 100%;
+}
+
+/* STATS */
+
+.stats {
+  background: var(--navy);
+  color: var(--white);
+  padding: 70px 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.stat {
+  text-align: center;
+  padding: 20px;
+  border-right: 1px solid rgba(249, 246, 240, 0.15);
+}
+
+.stat:last-child {
+  border: 0;
+}
+
+.stat strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 48px;
+  font-weight: 400;
+  color: var(--gold-light);
+}
+
+.stat span {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: rgba(249, 246, 240, 0.55);
+}
+
+/* COLLECTION */
+
+.collection {
+  padding: 130px 0;
+}
+
+.sectionHeading {
+  max-width: 720px;
+  margin-bottom: 60px;
+}
+
+.sectionHeading p {
+  margin-top: 20px;
+  color: var(--muted);
+}
+
+.residenceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+}
+
+.residenceCard {
+  position: relative;
+  overflow: hidden;
+  background: #ece6d5;
+}
+
+.residenceCard img {
+  height: 500px;
+  transition: transform 0.8s;
+}
+
+.residenceCard:hover img {
+  transform: scale(1.05);
+}
+
+.residenceInfo {
+  padding: 28px;
+  background: var(--white);
+}
+
+.residenceInfo small {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+.residenceInfo h3 {
+  font-family: var(--serif);
+  font-size: 35px;
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.residenceInfo p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.residenceMeta {
+  display: flex;
+  gap: 20px;
+  margin-top: 15px;
+  font-size: 12px;
+  color: var(--text);
+  opacity: 0.7;
+}
+
+/* FEATURES */
+
+.features {
+  background: var(--cream);
+  padding: 130px 0;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: rgba(139, 140, 137, 0.35);
+  margin-top: 60px;
+}
+
+.feature {
+  background: var(--cream);
+  padding: 45px 35px;
+  min-height: 230px;
+}
+
+.featureNumber {
+  color: var(--gold);
+  font-size: 12px;
+}
+
+.feature h3 {
+  font-family: var(--serif);
+  font-size: 28px;
+  margin: 15px 0;
+  font-weight: 500;
+}
+
+.feature p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ARCHITECTURE */
+
+.architecture {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 700px;
+}
+
+.architectureImage {
+  background:
+    url("/brochure/villa-day.jpg")
+    center/cover;
+}
+
+.architectureContent {
+  background: var(--navy);
+  color: var(--white);
+  padding: 100px 12%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.architectureContent h2 {
+  color: var(--white);
+}
+
+.architectureContent p {
+  color: rgba(249, 246, 240, 0.65);
+  margin-top: 25px;
+}
+
+.architectureList {
+  margin-top: 35px;
+}
+
+.architectureList div {
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(249, 246, 240, 0.15);
+  font-size: 14px;
+}
+
+/* FLOOR PLANS */
+
+.plans {
+  padding: 130px 0;
+}
+
+.plansGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.plansIntro p {
+  margin-top: 25px;
+  color: var(--muted);
+}
+
+.plansCta {
+  margin-top: 35px;
+}
+
+.planBox {
+  background: #ece6d5;
+  padding: 30px;
+}
+
+.planBox img {
+  height: 450px;
+  object-fit: contain;
+}
+
+/* LIFESTYLE */
+
+.lifestyle {
+  background: var(--navy-light);
+  color: var(--white);
+  padding: 130px 0;
+}
+
+.lifestyle h2 {
+  color: var(--white);
+}
+
+.lifestyleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 60px;
+}
+
+.lifestyleCard {
+  position: relative;
+  height: 430px;
+  overflow: hidden;
+}
+
+.lifestyleCard img {
+  height: 100%;
+  transition: 0.7s;
+}
+
+.lifestyleCard:hover img {
+  transform: scale(1.06);
+}
+
+.lifestyleOverlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 35px 25px;
+  background: linear-gradient(transparent, rgba(18, 36, 29, 0.85));
+}
+
+.lifestyleOverlay h3 {
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.lifestyleOverlay p {
+  margin-top: 6px;
+}
+
+/* LOCATION */
+
+.location {
+  padding: 130px 0;
+  background: var(--cream);
+}
+
+.locationGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.locationImage {
+  height: 550px;
+}
+
+.locationImage img {
+  height: 100%;
+}
+
+.locationText p {
+  margin-top: 25px;
+  color: var(--muted);
+}
+
+.locationList {
+  margin-top: 35px;
+}
+
+.locationList div {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(139, 140, 137, 0.35);
+  font-size: 14px;
+}
+
+/* FAQ */
+
+.faq {
+  padding: 130px 0;
+}
+
+.faqHeading {
+  text-align: center;
+}
+
+.faqContainer {
+  max-width: 850px;
+  margin: 60px auto 0;
+}
+
+.faqItem {
+  border-bottom: 1px solid var(--border);
+}
+
+.faqQuestion {
+  width: 100%;
+  padding: 25px 0;
+  border: 0;
+  background: none;
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+  font-family: var(--serif);
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.faqAnswer {
+  display: none;
+  padding: 0 0 25px;
+  color: var(--muted);
+}
+
+.faqItemActive .faqAnswer {
+  display: block;
+}
+
+/* CTA */
+
+.cta {
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+  background:
+    linear-gradient(rgba(18, 36, 29, 0.72), rgba(18, 36, 29, 0.72)),
+    url("/brochure/villa-twilight.jpg")
+    center/cover;
+}
+
+.ctaContent {
+  width: min(800px, 90%);
+  margin: auto;
+}
+
+.cta h2 {
+  color: var(--white);
+}
+
+.cta p {
+  margin: 25px auto 35px;
+  color: rgba(249, 246, 240, 0.8);
+  max-width: 600px;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+  .hero h1 {
+    font-size: 58px;
+  }
+
+  .introGrid,
+  .plansGrid,
+  .locationGrid,
+  .architecture {
+    grid-template-columns: 1fr;
+  }
+
+  .introImage,
+  .locationImage {
+    height: 450px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat {
+    border-bottom: 1px solid rgba(249, 246, 240, 0.15);
+  }
+
+  .residenceGrid,
+  .featureGrid,
+  .lifestyleGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .architectureImage {
+    min-height: 450px;
+  }
+
+  .architectureContent {
+    padding: 80px 8%;
+  }
+
+  .heroButtons {
+    flex-direction: column;
+    width: fit-content;
+  }
+}

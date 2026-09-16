@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Check } from "lucide-react";
 import { Reveal, Overline } from "../components/Reveal";
 import { formatBlogDate } from "../data";
 
@@ -152,6 +152,92 @@ export default function BlogPost({ post, related = [] }) {
                 <h3 className="pt-3 font-serif-display text-2xl font-light leading-snug text-gold">
                   {block.h3}
                 </h3>
+              </Reveal>
+            );
+          }
+
+          if (typeof block === "object" && block?.list) {
+            return (
+              <Reveal key={i} delay={delay}>
+                <ul className="space-y-3">
+                  {block.list.map((item, j) => (
+                    <li key={j} className="flex items-start gap-3">
+                      <Check
+                        className="mt-1.5 h-4 w-4 shrink-0 text-gold"
+                        strokeWidth={1.8}
+                      />
+                      <span className="font-body text-base font-light leading-[1.85] text-ivory/75 sm:text-lg">
+                        <InlineText text={item} />
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </Reveal>
+            );
+          }
+
+          if (typeof block === "object" && block?.note) {
+            return (
+              <Reveal key={i} delay={delay}>
+                <div className="rounded-2xl border border-gold/25 bg-gold/[0.06] p-6">
+                  <p className="font-body text-[11px] font-semibold uppercase tracking-[0.25em] text-gold">
+                    Note
+                  </p>
+                  <p className="mt-3 font-body text-base font-light leading-[1.85] text-ivory/80 sm:text-lg">
+                    <InlineText text={block.note} />
+                  </p>
+                </div>
+              </Reveal>
+            );
+          }
+
+          if (typeof block === "object" && block?.caption) {
+            return (
+              <Reveal key={i} delay={delay}>
+                <p className="font-body text-xs font-light italic leading-relaxed text-ivory/45">
+                  <InlineText text={block.caption} />
+                </p>
+              </Reveal>
+            );
+          }
+
+          if (typeof block === "object" && block?.table) {
+            const { headers, rows } = block.table;
+            return (
+              <Reveal key={i} delay={delay}>
+                <div className="overflow-x-auto rounded-2xl border border-gold/15">
+                  <table className="w-full min-w-[560px] border-collapse text-left">
+                    <thead>
+                      <tr className="border-b border-gold/20 bg-forest/40">
+                        {headers.map((h) => (
+                          <th
+                            key={h}
+                            className="whitespace-nowrap px-5 py-3.5 font-body text-[11px] uppercase tracking-[0.18em] text-gold"
+                          >
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {rows.map((row, r) => (
+                        <tr
+                          key={r}
+                          className={r !== rows.length - 1 ? "border-b border-gold/10" : ""}
+                        >
+                          {row.map((cell, c) => (
+                            <td
+                              key={c}
+                              className="px-5 py-3.5 font-body text-sm font-light text-ivory/75"
+                            >
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </Reveal>
             );
           }

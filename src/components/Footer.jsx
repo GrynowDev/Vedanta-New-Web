@@ -23,6 +23,8 @@ export default function Footer() {
             <h4 className="font-body text-[11px] uppercase tracking-[0.3em] text-gold">Explore</h4>
             <ul className="mt-5 space-y-3 font-body text-sm text-ivory/70">
               <li><Link href="/luxury-villas-in-kufri" className="link-underline hover:text-ivory">The Villas</Link></li>
+              <li><Link href="/luxury-apartments-in-kufri" className="link-underline hover:text-ivory">Apartments</Link></li>
+              <li><Link href="/wellness-retreat-in-kufri" className="link-underline hover:text-ivory">Wellness</Link></li>
               <li><Link href="/gallery" className="link-underline hover:text-ivory">Gallery</Link></li>
               <li><Link href="/blogs" className="link-underline hover:text-ivory">Blog</Link></li>
               <li><Link href="/about-us" className="link-underline hover:text-ivory">About Us</Link></li>
