@@ -1151,11 +1151,10 @@ export const CONTACT = {
 
 // Instagram reel IDs shown in the homepage "Our Work" section
 export const INSTAGRAM_REELS = [
-  { id: "Db2puawzMQi" },
-  { id: "DdTxJ0YTWk5" },
-  { id: "DdO3V9CTVpz" },
-  { id: "DcoHvM0TGj4" },
-
+  { id: "Df82vx4OHnq" },
+  { id: "Df8SAfGII5L" },
+  { id: "Df8RtklIK6W" },
+  { id: "Df8RSX7I0Z3" },
 ];
 
 // ---------------------------------------------------------------------------
