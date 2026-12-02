@@ -1705,7 +1705,7 @@ export const APARTMENT_PAGE_FAQS = [
 
 export const BLOGS = [
   {
-    slug: "villa-or-apartment-in-kufri-what-actually-works-for-a-three-generation-family-tr",
+    slug: "villa-or-apartment-in-kufri-what-actually-works-for-a-three-generation-family-trip",
     title: "Villa or Apartment in Kufri: What Actually Works for a Three-Generation Family Trip",
     metaTitle: "Villa or Apartment in Kufri for a Three-Generation Family Trip",
     excerpt:
@@ -1713,7 +1713,7 @@ export const BLOGS = [
     category: "Stay",
     date: "2026-12-02",
     readTime: "8 min read",
-    cover: "https://thumbnail-agent-bucket.s3.ap-south-1.amazonaws.com/thumbnail-agent/a60a0412-6300-4d8e-b0b7-af17fb2a0200.png",
+    cover: "https://thumbnail-agent-bucket.s3.ap-south-1.amazonaws.com/thumbnail-agent/5b45c96e-b986-424b-945c-5b04680c5a85.png",
     content: [
       "Picture this: grandparents in their seventies who tire easily on stairs, parents trying to coordinate meals and schedules, and two kids who need space to run around without anyone worrying about them wandering off. That's the real planning problem behind \"villa vs. apartment\" for most families booking a trip to Kufri together, and it's worth working through properly before you book anything.",
       {
@@ -1749,7 +1749,7 @@ export const BLOGS = [
     ],
   },
   {
-    slug: "villa-stay-or-wellness-retreat-which-vedanta-package-actually-fits-your-kufri-tr",
+    slug: "villa-stay-or-wellness-retreat-which-vedanta-package-actually-fits-your-kufri-trip",
     title: "Villa Stay or Wellness Retreat: Which Vedanta Package Actually Fits Your Kufri Trip?",
     metaTitle: "Villa Stay or Wellness Retreat: Which Vedanta Package Fits Your Trip?",
     excerpt:
@@ -1757,7 +1757,7 @@ export const BLOGS = [
     category: "Stay",
     date: "2026-12-02",
     readTime: "9 min read",
-    cover: "https://thumbnail-agent-bucket.s3.ap-south-1.amazonaws.com/thumbnail-agent/9cd5d050-1913-412f-ae4d-6a8c8d83965d.png",
+    cover: "https://thumbnail-agent-bucket.s3.ap-south-1.amazonaws.com/thumbnail-agent/4b123a0b-be71-4f51-822d-c3f5c8d57be5.png",
     content: [
       "If you've already shortlisted Vedanta for your Kufri trip, the real question left isn't \"where should we stay\" but \"what kind of trip is this.\" A private villa holiday and a structured wellness retreat at the same property can feel like two different vacations entirely. One gives you a fully private Himalayan residence to do with as you please. The other gives you a guided, scheduled program built around forest therapy, movement, and spa treatments. This guide breaks down exactly what each includes, where they overlap, and how to decide which one actually matches why you're traveling.",
       {
@@ -1809,7 +1809,7 @@ export const BLOGS = [
     category: "Destination",
     date: "2026-12-02",
     readTime: "7 min read",
-    cover: "https://thumbnail-agent-bucket.s3.ap-south-1.amazonaws.com/thumbnail-agent/69cf3ca9-63a5-4618-be17-fb4f07b697de.png",
+    cover: "https://thumbnail-agent-bucket.s3.ap-south-1.amazonaws.com/thumbnail-agent/9bf23172-b9b8-41fe-b70a-4b3cee18a311.png",
     content: [
       {
         h2: "When Does It Typically Start Snowing in Kufri?",
