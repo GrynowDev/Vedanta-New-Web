@@ -1705,6 +1705,57 @@ export const APARTMENT_PAGE_FAQS = [
 
 export const BLOGS = [
   {
+    slug: "snow-fell-on-kufri-this-week-heres-what-it-looked-like-from-our-villa",
+    title: "Snow Fell on Kufri This Week — Here's What It Looked Like From Our Villa",
+    metaTitle: "Snow Fell on Kufri This Week — Here's What It Looked Like From Our Villa",
+    excerpt:
+      "First-hand account of Kufri's snowfall this week: how the deodar forest transforms, temperature contrasts between sun and shade, and what snow actually looks like here.",
+    category: "Experiences",
+    date: "2026-12-07",
+    readTime: "9 min read",
+    cover: "https://thumbnail-agent-bucket.s3.ap-south-1.amazonaws.com/thumbnail-agent/56bf7b0e-6532-452c-a2a1-0879a19f82e1.png",
+    content: [
+      "It's just past four in the afternoon when the first flake lands on the stone railing outside the living room. I'm writing this from Vedanta, and I almost miss it because the light has gone that particular flat grey that usually just means rain is coming. Then another lands. Then three more, slower than rain, drifting more than falling.",
+      "The valley below us, the one our bedroom and the upper deck both open onto, has already started to blur at the edges. By the time I've called the kitchen team to come look, the deodar forest that wraps around the property has gone quiet in a way I haven't heard it go quiet before. No birds. No wind through the branches. Just this soft, continuous hush settling over the ridge.",
+      "Kufri gets its first proper snow at different times each year, and you can never predict the exact day, but you can usually feel it building for twenty-four hours beforehand: the cold gets a different texture, drier and sharper, and the sky over the valley sits lower than usual. That's exactly how this week began. By the time the light faded on day one, the forest path leading down from the villa had a thin white dusting, and the mountains that frame the valley on the far side had already disappeared behind a curtain of falling snow in Kufri.",
+      {
+        h2: "What Kufri Actually Looks Like Under Snow",
+      },
+      "What does it actually look like when it snows in Kufri? In plain terms: the deodar and pine forest turns a dark green-black against white, the valley floor loses all its usual brown and gold tones within hours, and the mountain ridgelines in the distance vanish and reappear as the snow clouds move through. It isn't the flat, uniform white you see in postcards. It's layered, because Kufri sits in forested, undulating terrain rather than open slopes, so the snow catches differently on branches, rooftops, stone walls and open ground.",
+      "By the second morning, the forest around the villa looks like it's been outlined in pencil. Every branch holds a ridge of snow along its top edge while the undersides stay dark and bare, so the whole tree line has this sketched, almost deliberate look to it. Sound changes too: footsteps on the path go soft and muffled, and the stream that normally chatters somewhere below the ridge goes almost silent under its icing of frost.",
+      "Temperature-wise, mornings during the snowfall week sat well below what most guests expect from a hill station, cold enough that breath fogs the moment you step outside, but the afternoons, when the sun breaks through, soften things quickly. Snow on a sunlit stone courtyard starts to glisten and drip within an hour, while the same snow two metres away, in the shade of the forest, stays frozen and powdery for days. That contrast, between sun-warmed stone and shaded forest floor, is the single most distinctive thing about watching snow settle in Kufri rather than on an open mountain slope.",
+      {
+        h2: "Inside Vedanta During the Snowfall Week",
+      },
+      "This is our own team's account of the week, not something relayed secondhand, because we were the ones moving between the kitchen, the decks and the forest path each day as the snow kept falling.",
+      "By day three, the grounds had changed completely. The villa itself is a spacious property spread across four private levels, and each level seemed to catch the snow differently: the lower terrace held a thick, undisturbed blanket because almost no one walked across it, while the upper deck, used constantly for morning tea, stayed packed down into a smooth, walkable crust.",
+      "One specific moment stands out. On the fourth morning, a guest staying in the upper-level bedroom asked to do her forest walk anyway, snow or not. We went out along the short forest trail that loops behind the property, and within minutes the only sounds were her boots crunching and the occasional soft thump of snow sliding off a branch overhead. She stopped at the usual clearing we use for quiet sitting and just stood there for a few minutes, not saying anything. That kind of silence is hard to manufacture and even harder to describe honestly, but it's the clearest proof we have that the forest setting does something different to people once snow is on it.",
+      "Indoors, the rhythm shifted too. The fireplace got lit earlier each evening, by 4pm rather than 6, and the kitchen team started pulling out heavier, slow-cooked meals without anyone asking. Hot water for baths ran longer because people simply stayed in longer. By midweek, the path from the villa to the lower gate had been cleared twice, re-snowed once overnight, and cleared again, which gives you a sense of just how steadily it kept coming.",
+      {
+        h2: "Narrative Diary of a Snowfall Week",
+      },
+      "Keeping a running account of the days turned out to matter more than we expected, so here is the week as we actually logged it, entry by entry.",
+      "Day one: First flakes at 4pm, light gone flat and grey, forest gone silent. A thin dusting on the path by nightfall.",
+      "Day two: Woke to the forest outlined in white along every branch top. Guests gathered on the upper deck with blankets and tea, mostly just watching rather than talking.",
+      "Day three: The heaviest fall of the week. The lower terrace disappeared under a thick blanket, and the villa's four levels each wore the snow differently depending on foot traffic and sun exposure.",
+      "Day four: A guest insisted on her forest walk despite the snow. The quiet at the clearing where she stopped is still the moment our team keeps returning to when we talk about this week.",
+      "Day five: Sun broke through by midday. Snow on the sunlit courtyard began dripping within the hour, while the shaded forest floor stayed frozen and untouched. The path to the lower gate, cleared twice already, needed clearing a third time after one last overnight dusting.",
+      "Reading it back now, the diary isn't dramatic. It's mostly small, repeated observations, light, sound, who stood where, but together they're a far more accurate record of what a snowfall week here actually feels like than any single dramatic headline moment could be.",
+      {
+        h2: "Sensory Description of the Property in Snow",
+      },
+      "Beyond what it looks like, it's worth setting down what the property actually feels, sounds and smells like once the snow settles in properly, since that's the part photographs never quite capture.",
+      "Underfoot, the stone courtyard goes from gritty to a soft, compacting crunch, while the wooden decking develops a faint give beneath boots that isn't there the rest of the year. The air carries woodsmoke from the fireplace earlier and more persistently than usual, mixing with the colder, mineral smell that comes off fresh snow itself. Indoors, the heavier, slow-cooked meals the kitchen leans into during this week add their own warmth to the air, so there's a constant low note of simmering stock or spiced tea threading through the rooms. Touch-wise, every surface divides cleanly into two temperatures: the sun-warmed stone of the courtyard, damp and almost mild by early afternoon, against the forest-shaded railings and rooftops, which stay bone-cold and dry to the hand for days. And always, underneath everything else, there's that hush, footsteps muffled, the stream nearly silent, that makes the whole property feel smaller, closer and quieter than it does any other time of year.",
+      {
+        h2: "Is It Worth Visiting Kufri Just for the Snow?",
+      },
+      "Short answer: yes, but only if you understand what you're actually going for.",
+      "If the goal is watching snow fall and settle over a real forested valley, slowly, over several days, rather than chasing a single dramatic snowfall event, then Kufri genuinely delivers that. What it won't give you is guaranteed snow on demand or wide-open ski-slope drama. The appeal here is quieter and more atmospheric: a forest going still, a valley disappearing and reappearing through cloud, a villa that changes mood hour by hour as the light and snow shift.",
+      "The honest caveat is practical, not emotional. Snowfall in the hills affects road conditions and daily temperatures in ways that matter for planning, especially for a family travelling with children or elderly parents, so it's worth reading up separately on how winter weather and road access actually behave in this region before locking in dates built entirely around catching snow. Snow timing also isn't something anyone can promise you weeks in advance.",
+      "But if you're drawn to the image of waking up in a forest villa while snow quietly reshapes everything outside your window, that image is real. We watched it happen this week, moment by moment, from the deck of this one. If that's the kind of week you've been picturing, it's worth imagining yourself at Vedanta during the next snowfall season and seeing what the villa looks like when it's your turn to watch the first flakes land.",
+    ],
+  },
+  {
     slug: "villa-or-serviced-apartment-in-kufri-which-fits-your-himalayan-trip",
     title: "Villa or Serviced Apartment in Kufri: Which Fits Your Himalayan Trip?",
     metaTitle: "Villa or Serviced Apartment in Kufri: Which Fits Your Himalayan Trip?",
